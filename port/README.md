@@ -93,6 +93,7 @@ nobody is watching:
 | `OPENTS_SHOT=<file.bmp>` | Saves the screen for each of the first 10 frames presented, then every 60th. |
 | `OPENTS_FPS=1` | Logs the presented and game frame rates every five seconds. |
 | `OPENTS_FPSCOUNTER=1` | Starts with the frame rate counter on (see below) and logs its value every five seconds. |
+| `OPENTS_UNCAPPED=1` | Presents every frame the game draws, however soon after the last one, for measuring how fast it can draw. Normally a frame is presented at most once per display refresh, and on RISC OS a map frame that would be finished too soon to be presented isn't drawn. Through the Pi's overlay with only two buffers, a present still waits for the display to switch buffers. |
 | `OPENTS_SYNCLOG=1` | Logs a summary of the game state every 500 frames. The same `SPAWN.INI` game gives the same lines on the Mac and the Pi, so a difference shows where two machines part. |
 
 On RISC OS these are system variables (`*Set OPENTS_FPS 1`).

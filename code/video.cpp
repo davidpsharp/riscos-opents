@@ -97,6 +97,12 @@ static void Update_Present_Interval(int refreshrate)
 	if (_PresentInterval > 100) {
 		_PresentInterval = 100;
 	}
+
+	// OPENTS_UNCAPPED=1 presents every frame drawn, however soon after the last, for benchmarks.
+	static bool const uncapped = getenv("OPENTS_UNCAPPED") != nullptr;
+	if (uncapped) {
+		_PresentInterval = 0;
+	}
 }
 
 

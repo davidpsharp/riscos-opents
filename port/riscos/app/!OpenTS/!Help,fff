@@ -232,6 +232,11 @@ running the game:
 
   *Set OPENTS_FPS 1
 
+To measure how many frames a second the machine can draw, also set
+OPENTS_UNCAPPED (*Set OPENTS_UNCAPPED 1): the game then draws every
+frame and sends each to the screen, instead of at most one each time
+the screen refreshes. Leave it unset for normal play.
+
 Known issues in this preview:
 
   * The end credits' text isn't drawn.
@@ -246,6 +251,10 @@ Known issues in this preview:
 
 Changes
 -------
+
+0.1.4
+  * For benchmarks, *Set OPENTS_UNCAPPED 1 draws every frame and sends
+    each to the screen (see Problems above).
 
 0.1.3
   * PackMan can install the game and keep it up to date, and an update
